@@ -15,7 +15,7 @@ jobs:
       - name: set up node js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: 'lts/*'
       - name: install dependencies
         run: npm install
       - name: run test link
@@ -29,7 +29,7 @@ jobs:
       - name: set up node js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: 'lts/*'
       - name: install dependencies
         run: npm install
       - name: run test
@@ -43,7 +43,7 @@ jobs:
       - name: set up node js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: 'lts/*'
       - name: install dependencies
         run: npm install
       - name: run build
